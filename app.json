@@ -3,7 +3,7 @@
     "name": "Push-ups Trainer",
     "slug": "pushups-trainer",
     "scheme": "pushupstrainer",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "platforms": [
       "android",
       "web"
@@ -30,7 +30,7 @@
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE"
       ],
-      "versionCode": 2
+      "versionCode": 3
     },
     "plugins": [
       "expo-router",
