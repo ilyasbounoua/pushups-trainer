@@ -3,11 +3,11 @@ plugins {
   id 'expo-module-gradle-plugin'
 }
 
-group = 'expo.modules.resttimer'
+group = 'expo.modules.notifier'
 version = '1.0.0'
 
 android {
-  namespace "expo.modules.resttimer"
+  namespace "expo.modules.notifier"
   defaultConfig {
     versionCode 1
     versionName "1.0.0"
@@ -16,4 +16,5 @@ android {
 
 dependencies {
   implementation 'androidx.core:core:1.17.0'
+  implementation 'androidx.lifecycle:lifecycle-process:2.9.3'
 }

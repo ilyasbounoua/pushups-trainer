@@ -50,14 +50,7 @@
           "imageWidth": 160
         }
       ],
-      "expo-asset",
-      [
-        "expo-notifications",
-        {
-          "icon": "./assets/notification-icon.png",
-          "color": "#1565C0"
-        }
-      ]
+      "expo-asset"
     ],
     "experiments": {
       "typedRoutes": true
