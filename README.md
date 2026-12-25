@@ -4,8 +4,8 @@
 
 <div align="center">
 
-![Platform: Android](https://img.shields.io/badge/platform-Android-1E88E5?style=for-the-badge&labelColor=0D47A1&logo=android&logoColor=white)
-![Ads: none](https://img.shields.io/badge/ads-none-1E88E5?style=for-the-badge&labelColor=0D47A1)
+[![Latest version](https://img.shields.io/github/v/release/ilyasbounoua/pushups-trainer?label=latest&style=for-the-badge&labelColor=0D47A1&color=1E88E5)](https://github.com/ilyasbounoua/pushups-trainer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ilyasbounoua/pushups-trainer/total?label=downloads&logo=github&style=for-the-badge&labelColor=0D47A1&color=1E88E5)](https://github.com/ilyasbounoua/pushups-trainer/releases)
 [![Licence: GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-1E88E5?style=for-the-badge&labelColor=0D47A1)](LICENSE)
 
 </div>
@@ -13,8 +13,6 @@
 A free and open source Android app that takes you from your first push-up to 100 in a row.
 
 No ads, no account, no server: everything stays on your phone.
-
-**Status:** in development. The main features are written and being tested.
 
 ## Screenshots
 
@@ -31,11 +29,11 @@ No ads, no account, no server: everything stays on your phone.
 
 ## Download
 
-The first public release is not out yet. When it is, you can get it here:
-
 <div align="center">
   <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/ilyasbounoua/pushups-trainer"><img src="docs/images/badge-obtainium.png" width="31%" alt="Get it on Obtainium" /></a>
-  <a href="https://github.com/ilyasbounoua/pushups-trainer/releases"><img src="docs/images/badge-github.png" width="31%" alt="Get it on GitHub" /></a>
+  <a href="https://github.com/ilyasbounoua/pushups-trainer/releases/latest"><img src="docs/images/badge-github.png" width="31%" alt="Get it on GitHub" /></a>
+
+  SHA-256 signature: <code>caba36af4028055407536f32bb47c33d1cb8bcf588ffd05ba263b624b6f5b1ed</code>
 </div>
 
 [Obtainium](https://github.com/ImranR98/Obtainium) installs the app from this page and keeps it up to date.
@@ -84,7 +82,7 @@ npm run web
 | `npm run lint` | Linter |
 | `npm run typecheck` | Type check |
 
-The **APK** workflow on GitHub Actions builds an installable file for each version tag, such as `v0.2.0`.
+The **APK** workflow on GitHub Actions builds, signs and publishes a release for each version tag, such as `v0.2.0`.
 
 ## Credits
 

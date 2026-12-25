@@ -1,4 +1,5 @@
 import Constants from 'expo-constants';
+import { router } from 'expo-router';
 import { Image, Linking, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -31,6 +32,11 @@ export default function Info() {
             surface={home}
             label="Report a problem or an idea"
             onPress={() => Linking.openURL(`${REPO}/issues`)}
+          />
+          <Button
+            surface={home}
+            label="Font and icon licences"
+            onPress={() => router.push('/licences')}
           />
         </View>
         <Card surface={home} style={styles.legal}>
